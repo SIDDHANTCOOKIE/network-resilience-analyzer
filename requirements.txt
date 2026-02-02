@@ -1,0 +1,7 @@
+networkx
+matplotlib
+scipy
+numpy
+streamlit>=1.41.0
+folium
+streamlit-folium
